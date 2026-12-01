@@ -21,3 +21,5 @@ Landings, webs, tiendas online y apps para negocios cubanos. Cobramos en USDT ·
 |---|---|
 | [mercado-mayorista](https://github.com/pyrofast/mercado-mayorista) | Marketplace B2B para Cuba: las MiPYMES publican sus productos al por mayor y los compradores comparan precios por cantidad y contactan al proveedor por WhatsApp |
 | [pagosms](https://github.com/pyrofast/pagosms) | Pasarela propia de pagos por SMS (Cuba): APK lectora + servidor de pruebas FastAPI |
+
+- **LeadPay** — enlaces de pago con captura de cliente y confirmacion automatica por SMS para vendedores en Cuba.
