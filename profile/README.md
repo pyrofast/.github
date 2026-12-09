@@ -14,6 +14,7 @@ Landings, webs, tiendas online y apps para negocios cubanos. Cobramos en USDT ·
 - [Pickea](https://pickea.pages.dev) — Gangas de hoy en Cuba: compra y vende con gente verificada en QvaPay.
 - [Royal Essence](https://royalessence.store) — Perfumería a domicilio en todas las provincias de Cuba y remesas a Cuba.
 - [JB Recargas](https://jbrecargas.store) — Recargas de diamantes de Free Fire al instante, con entrega automática 24/7.
+- [Phanto](https://phanto.lat) — Recargas de Free Fire, PUBG y más juegos, y gift cards.
 
 ## Repositorios
 
